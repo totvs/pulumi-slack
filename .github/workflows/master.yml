@@ -37,6 +37,9 @@ jobs:
         uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: pulumi/pulumictl
+          # Pinned: newer pulumictl keeps the previous tag's build metadata and generates
+          # an invalid version with two "+" (e.g. 0.0.6-alpha.1+abc+def).
+          tag: v0.0.32
       - name: Install Pulumi CLI
         uses: pulumi/action-install-pulumi-cli@v2
         with:
@@ -91,6 +94,9 @@ jobs:
         uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: pulumi/pulumictl
+          # Pinned: newer pulumictl keeps the previous tag's build metadata and generates
+          # an invalid version with two "+" (e.g. 0.0.6-alpha.1+abc+def).
+          tag: v0.0.32
       - name: Install Pulumi CLI
         uses: pulumi/action-install-pulumi-cli@v2
         with:
@@ -133,6 +139,9 @@ jobs:
         uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: pulumi/pulumictl
+          # Pinned: newer pulumictl keeps the previous tag's build metadata and generates
+          # an invalid version with two "+" (e.g. 0.0.6-alpha.1+abc+def).
+          tag: v0.0.32
       - name: Install Pulumi CLI
         uses: pulumi/action-install-pulumi-cli@v2
         with:
