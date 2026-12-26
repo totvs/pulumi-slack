@@ -63,7 +63,7 @@ jobs:
         goversion: [1.16.x]
         dotnetversion: [ 3.1.301 ]
         nodeversion: [ 14.x ]
-        pythonversion: [ 3.7 ]
+        pythonversion: [ "3.11" ]
         language: [ nodejs, python, dotnet, go ]
     steps:
       - name: Checkout Repo
