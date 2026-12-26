@@ -121,8 +121,12 @@ jobs:
           path: ${{ github.workspace}}/sdk/${{ matrix.language }}.tar.gz
   publish:
     name: publish
-    needs: build_sdk
+    # The release only ships the provider binaries built by GoReleaser and does not use the
+    # SDK artifacts, so it does not wait for build_sdk.
+    needs: prerequisites
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # GoReleaser creates the GitHub release
     strategy:
       matrix:
         goversion: [1.16.x]
