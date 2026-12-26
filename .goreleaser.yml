@@ -17,6 +17,10 @@ builds:
       - darwin
       - windows
       - linux
+    ignore:
+      # Go 1.16 (used by CI) does not support windows/arm64. It was also not part of past releases.
+      - goos: windows
+        goarch: arm64
     ldflags:
       - -X github.com/totvs/pulumi-slack/provider/pkg/version.Version={{.Tag}}
     main: ./cmd/pulumi-resource-slack/
